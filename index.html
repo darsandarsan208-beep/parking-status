@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Parking Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+    </div>
+    <div class="container">
+        <header>
+            <h1>IoT Smart Parking</h1>
+            <div class="status-summary">
+                <p>Available Slots: <span id="free-slots-count">3</span>/3</p>
+            </div>
+        </header>
+
+        <main class="parking-grid">
+            <!-- Slot 1 -->
+            <div class="slot-card" id="slot-1">
+                <div class="slot-header">
+                    <h2>Slot 1</h2>
+                    <div class="led-container">
+                        <div class="led led-green" id="led-1"></div>
+                    </div>
+                </div>
+                <div class="slot-details">
+                    <p class="status-text" id="status-1">Free</p>
+                    <div class="gate-status">Gate: <span id="gate-1">Closed</span></div>
+                </div>
+                <button class="reserve-btn" id="btn-1" onclick="reserveSlot(1)">Reserve</button>
+            </div>
+
+            <!-- Slot 2 -->
+            <div class="slot-card" id="slot-2">
+                <div class="slot-header">
+                    <h2>Slot 2</h2>
+                    <div class="led-container">
+                        <div class="led led-green" id="led-2"></div>
+                    </div>
+                </div>
+                <div class="slot-details">
+                    <p class="status-text" id="status-2">Free</p>
+                    <div class="gate-status">Gate: <span id="gate-2">Closed</span></div>
+                </div>
+                <button class="reserve-btn" id="btn-2" onclick="reserveSlot(2)">Reserve</button>
+            </div>
+
+            <!-- Slot 3 -->
+            <div class="slot-card" id="slot-3">
+                <div class="slot-header">
+                    <h2>Slot 3</h2>
+                    <div class="led-container">
+                        <div class="led led-green" id="led-3"></div>
+                    </div>
+                </div>
+                <div class="slot-details">
+                    <p class="status-text" id="status-3">Free</p>
+                    <div class="gate-status">Gate: <span id="gate-3">Closed</span></div>
+                </div>
+                <button class="reserve-btn" id="btn-3" onclick="reserveSlot(3)">Reserve</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>ESP32 Interface Status: <span id="connection-status" class="connected">Connected</span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
